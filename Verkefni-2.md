@@ -8,7 +8,7 @@ Verkefni 2
 
 2. Ultrasonic Sensor
 * i. 3 mm nákvæmnd
- ( youtube link eða embedd )
+https://youtu.be/qn9H6nAs0mo
 
 3. LCD
 * i. Til þess að tengja í Backlight og LCD ljósið
