@@ -17,4 +17,4 @@ https://youtu.be/4-lhN9p-P48
 
 4. Ultrasonic og LCD 
 * i. Útaf því að raka og hitastig í lofti hefur áhrif á hraðanum sem að hljóð ferðast á þá getur það truflað mælinguna
- ( youtube link )
+https://youtu.be/K7fkk1YL2Sc
