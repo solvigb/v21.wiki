@@ -13,7 +13,7 @@ Verkefni 2
 3. LCD
 * i. Til þess að tengja í Backlight og LCD ljósið
 * ii. 8 pin er fyrir hraða og 4 pin er notað til þess að spara i/o,það þarf 4 eða 8 pinna til þess að senda/lesa gögn
- ( youtube link)
+https://youtu.be/4-lhN9p-P48
 
 4. Ultrasonic og LCD 
 * i. Útaf því að raka og hitastig í lofti hefur áhrif á hraðanum sem að hljóð ferðast á þá getur það truflað mælinguna
