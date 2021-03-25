@@ -8,6 +8,7 @@ Verkefni 2
 
 2. Ultrasonic Sensor
 * i. 3 mm nákvæmnd
+
 https://youtu.be/qn9H6nAs0mo
 
 3. LCD
