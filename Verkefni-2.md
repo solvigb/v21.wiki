@@ -3,17 +3,18 @@ Verkefni 2
 1. Hliðræn gildi
 
 i. Duty cycle í PWM er tímin sem að það tekur til að klára ON / OFF hring
-
-ii. 
+ ii. 
 
 
 2. Ultrasonic Sensor
-i. 3 mm nákvæmnd
+* i. 3 mm nákvæmnd
  ( youtube link eða embedd )
 
 3. LCD
 i. Til þess að tengja í Backlight og LCD ljósið
-ii. 8 pin er fyrir hraða og 4 pin er notað til þess að spara i/o,
+* ii. 8 pin er fyrir hraða og 4 pin er notað til þess að spara i/o,
+
+***
 það þarf 4 eða 8 pinna til þess að senda/lesa gögn
  ( youtube link)
 
