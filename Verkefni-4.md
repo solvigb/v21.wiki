@@ -5,7 +5,7 @@ Smelltu á Raw hér fyrir ofan og afritaðu svo textann í wiki síðuna þína 
 ## 4.1 Rafþéttar og tranistorar (1%)
 
 1. Hver er munurinn á rafhlöðu og rafþétti?
-    - Svar:
+    - Svar: Rafþéttir sparar og streymir út rafmagn þegar að það þarf og rafhlaða tekur rafmagn og streymir því þegar að það getur
 1. Hvað gerir transistor?
    - Svar:
 2. Hvað heita lappirnar á transistor?
