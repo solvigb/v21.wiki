@@ -84,4 +84,4 @@ Hlekkur á kóða
 Hvað gerir kóðinn?
 Svar:
 L293D er með tvo +V pinna (8 and 16), útskýrðu þá.
-Svar:
+Svar: Kubburin getur verið með tvo mótóra tengda í einu, 8 einu megin og 16 hinum megin, bæði eru power tengin
