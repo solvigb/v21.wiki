@@ -1,7 +1,7 @@
 # Verkefni 4 - Svarblað
 
 ## 4.1 Rafþéttar og tranistorar (1%)
-
+https://youtu.be/_y4uA-wVYzo
 1. Hver er munurinn á rafhlöðu og rafþétti?
     - Svar: Rafþéttir sparar og streymir út rafmagn þegar að það þarf og rafhlaða tekur rafmagn og streymir því þegar að það getur
 1. Hvað gerir transistor?
@@ -12,7 +12,7 @@
 ---
 
 ## 4.2 Servo Motors (2%)
-
+https://youtu.be/U_4PQL2TpAk
 1. Afhverju er heppilegt að nota rafþéttir með servo motor?
     - Svar: útaf því að mótórinn tekur mikið rafmagn á stuttum tíma þá getur rafþéttirin mýkt á
 2. Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
@@ -20,7 +20,7 @@
 
 
 ## 4.3. DC Motors (1%)
-
+https://youtu.be/5Sr0Eu5ohEM
 1. Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
    - Svar: dc mótorinn notar ekki alltaf jafnt mikið rafmagn og pwn getur stjórnað magninu eftir þörfu
 2. Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í _Lesson 13. DC Motors_?
@@ -31,7 +31,7 @@
    - Svar: servo mótorinn ákveður hversu langt hann fer eftir lengd eða gráður í staðin fyrir hraða
 
 ## 4.4. H-Bridge (1%)
-
+https://youtu.be/F7-Mu1YOUsc
 1. Hvað er hægt að gera með L293D?
    - Svar:L393D er microchip driver og hefur betri stjórn fyrir mótóra, hann getur sett mótóra að 5v til 36v og streymi upp að 600 ma 
 2. Hver er munurinn á L293 or L293D?
