@@ -21,9 +21,9 @@ Smelltu á Raw hér fyrir ofan og afritaðu svo textann í wiki síðuna þína 
 - [Hlekkur á kóða - Potentiometer]()
 
 1. Afhverju er heppilegt að nota rafþéttir með servo motor?
-    - Svar:
+    - Svar: útaf því að mótórinn tekur mikið rafmagn á stuttum tíma þá getur rafþéttirin mýkt á
 2. Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
-    - Svar:
+    - Svar:90 gráður
 
 ---
 
@@ -33,7 +33,7 @@ Smelltu á Raw hér fyrir ofan og afritaðu svo textann í wiki síðuna þína 
 - [Hlekkur á kóða]()
 
 1. Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
-   - Svar:
+   - Svar: dc mótorinn notar ekki alltaf jafnt mikið rafmagn og pwn getur stjórnað magninu eftir þörfu
 2. Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í _Lesson 13. DC Motors_?
    - Svar:
 3. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
@@ -75,11 +75,9 @@ Svar:
 Hvað er hægt að gera með L293D?
 Svar:
 Hver er munurinn á L293 or L293D?
-Svar:
+Svar: D í nafninu stendur fyrir Diode, l293d er með innbygðan diode
 4.5. DC motor reversing (2%)
 Hlekkur á myndband
-
-Hlekkur á kóða
 
 Hvað gerir kóðinn?
 Svar: Setur stöðu tveimur með einni breytu
