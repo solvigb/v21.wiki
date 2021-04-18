@@ -31,14 +31,13 @@ https://youtu.be/5Sr0Eu5ohEM
    - Svar: servo mótorinn ákveður hversu langt hann fer eftir lengd eða gráður í staðin fyrir hraða
 
 ## 4.4. H-Bridge (1%)
-https://youtu.be/F7-Mu1YOUsc
 1. Hvað er hægt að gera með L293D?
    - Svar:L393D er microchip driver og hefur betri stjórn fyrir mótóra, hann getur sett mótóra að 5v til 36v og streymi upp að 600 ma 
 2. Hver er munurinn á L293 or L293D?
    - Svar: Munurinn á l293 og l293d er "D" í nafninu sem stendur fyrir diode, það er diode innbygður í L293D en ekki l293
 
 ## 4.5. DC motor reversing (2%)
-
+https://youtu.be/F7-Mu1YOUsc
 1. Hvað gerir kóðinn?
     - Svar: Ef að takkin er niðri þá mun mótorinn snúast til hægtri en ef að takkin er uppi þá fer hann til vinstri
       "setMotor" ákveðir þessar áttir og hraða
