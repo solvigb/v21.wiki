@@ -1,4 +1,4 @@
-### 5.1 Interrupts (2%) 
+**_````_**### 5.1 Interrupts (2%) 
 1. Forrit byrjar en ef að t.d þriðja fallið kallar á interupt þá fer interupt í gang og þegar að það er búið heldur forritið áfram til fjórða fallið
 
 2. Skyldi maður vilja fá tilkynningu frá tölvupósti þá væri það hægt að nota interupt til þess að spila versta hljóðið í heiminum í símann sinn
@@ -33,5 +33,8 @@ https://youtu.be/mRU1cKKiBiQ
 1. MPU6050 er með 6-ása motiontracking kubb sem er 3-ása gyroscope og 3-ása hröðunarmælir og "Digital Motion Processor" eða DMP í litlum 4mm x 4mm pakka, það getur mælt hornréttar hreyfingar eða snúninga við alla þrá ása, stöðuga hreyfingin vegna þingdarafls, og líka dínamíka hreyfingin frá hreyfingu stuði eða titringi
 ### 5.9 Að stjórna servo motor með MPU6050 (2%) 
 https://youtu.be/y24gD7uSk8E
+
+### Kóði
+
 
 
