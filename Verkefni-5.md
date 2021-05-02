@@ -14,12 +14,8 @@ SCLK er línan fyrir klukkuna og SS/CS er lína fyrir meistarann til þess að v
 
 3.SPI er næstum með helmingið hraðari data transfer heldur en l2c og það eru engir start og stop bitar heldur þá geta gögn haldið áfram að streyma
 en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check og ekkert kerfi til þess að skoða hvort að gögn hafa komist að hinu tækinu 
-### 5.3 SPI samskipti milli tveggja Arduino. (3%)
-
 ### 5.4 Þráðlaus samskipti tveggja Arduino með notkun nRF24L01 (í eina átt) (3%) ✓
-
-### 5.5 Þráðlaus samskipti í báðar áttir með tveimur Arduino. (3%)
-
+-youtube hér-
 ### 5.6 Inter-Integrated Circuit (I2C) Protocol (1%)
 
 ### 5.7. I2C með tvo Arduino (3%)
