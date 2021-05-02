@@ -1,9 +1,19 @@
 ### 5.1 Interrupts (2%) ✓
 1. Forrit byrjar en ef að t.d þriðja fallið kallar á interupt þá fer interupt í gang og þegar að það er búið heldur forritið áfram til fjórða fallið
+
 2. Skyldi maður vilja fá tilkynningu frá tölvupósti þá væri það hægt að nota interupt til þess að spila versta hljóðið í heiminum í símann sinn
+
 3. Volatile breytur eru notaðar til þess að segja það að gildið getur breyst hvenar sem er 
 ### 5.2 SPI samskiptastaðallinn. (1%)
 
+1. Allir samskiptastaðilar sem deila sömu klukku signal eru samstillt
+
+2.Masterinn sendir gögn með einu bit í einu í gegnum mosi línuna, slaveinn getur líka sent til baka í gegnum miso línuna
+SCLK er línan fyrir klukkuna og SS/CS er lína fyrir meistarann til þess að velja á hvaða slave gögnin fara til
+
+
+3.SPI er næstum með helmingið hraðari data transfer heldur en l2c og það eru engir start og stop bitar heldur þá geta gögn haldið áfram að streyma
+en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check og ekkert kerfi til þess að skoða hvort að gögn hafa komist að hinu tækinu 
 ### 5.3 SPI samskipti milli tveggja Arduino. (3%)
 
 ### 5.4 Þráðlaus samskipti tveggja Arduino með notkun nRF24L01 (í eina átt) (3%) ✓
