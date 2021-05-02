@@ -16,7 +16,7 @@
  streyma
  en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check og ekkert kerfi til þess að skoða hvort að gögn hafa komist að hinu tækinu 
 ### 5.4 Þráðlaus samskipti tveggja Arduino með notkun nRF24L01 (í eina átt) (3%) 
--youtube hér-
+https://youtu.be/mRU1cKKiBiQ
 ### 5.6 Inter-Integrated Circuit (I2C) Protocol (1%)
 1. Masterinn sendir addressuna sem að hann vill tala við á alla
  slaveana og allir slaveanir kíkja hvort að addressan passar við
@@ -27,7 +27,7 @@
 ### 5.7. I2C með tvo Arduino (3%)
 
 ### 5.8 MPU6050 (3%) 
-
+https://youtu.be/y24gD7uSk8E
 ### 5.9 Að stjórna servo motor með MPU6050 (2%) 
 -youtube hér-
 
