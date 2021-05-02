@@ -27,7 +27,7 @@ https://youtu.be/mRU1cKKiBiQ
 ### 5.7. I2C með tvo Arduino (3%)
 
 ### 5.8 MPU6050 (3%) 
-https://youtu.be/y24gD7uSk8E
 ### 5.9 Að stjórna servo motor með MPU6050 (2%) 
--youtube hér-
+https://youtu.be/y24gD7uSk8E
+
 
