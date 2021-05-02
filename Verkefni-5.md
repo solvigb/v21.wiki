@@ -17,7 +17,12 @@ en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check 
 ### 5.4 Þráðlaus samskipti tveggja Arduino með notkun nRF24L01 (í eina átt) (3%) 
 -youtube hér-
 ### 5.6 Inter-Integrated Circuit (I2C) Protocol (1%)
-
+1. Masterinn sendir addressuna sem að hann vill tala við á alla
+ slaveana og allir slaveanir kíkja hvort að addressan passar við
+ þeirra eða ekki og ef að addressan er rétt þá sendist lá volta
+ ACK biti til baka til meistarans
+2. 8 bita
+3. l2c styður marga mastera og marga slavea
 ### 5.7. I2C með tvo Arduino (3%)
 
 ### 5.8 MPU6050 (3%) 
