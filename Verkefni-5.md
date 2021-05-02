@@ -25,8 +25,9 @@ https://youtu.be/mRU1cKKiBiQ
 2. 8 bita
 3. l2c styður marga mastera og marga slavea
 ### 5.7. I2C með tvo Arduino (3%)
-1.address 0 til 7
-2. Wire.onReceive(receiveEvent) keyrir þegar að gögn koma frá master og  Wire.onRequest(requestEvent) keyrir þegar að það er spurt um gögn frá master
+1. address 0 til 7
+2. Wire.onReceive(receiveEvent) keyrir þegar að gögn koma frá master
+   og  Wire.onRequest(requestEvent) keyrir þegar að það er spurt um gögn frá master
 ### 5.8 MPU6050 (3%) 
 ### 5.9 Að stjórna servo motor með MPU6050 (2%) 
 https://youtu.be/y24gD7uSk8E
