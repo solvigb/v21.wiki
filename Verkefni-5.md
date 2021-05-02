@@ -16,6 +16,7 @@
  streyma
  en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check og ekkert kerfi til þess að skoða hvort að gögn hafa komist að hinu tækinu 
 ### 5.4 Þráðlaus samskipti tveggja Arduino með notkun nRF24L01 (í eina átt) (3%) 
+Það vantar blað með nafni og myndbandið er bara í 2 sekúndur, hafði ekki tekið fullt myndband
 https://youtu.be/mRU1cKKiBiQ
 ### 5.6 Inter-Integrated Circuit (I2C) Protocol (1%)
 1. Masterinn sendir addressuna sem að hann vill tala við á alla
