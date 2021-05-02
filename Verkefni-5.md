@@ -23,4 +23,5 @@ en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check 
 ### 5.8 MPU6050 (3%) 
 
 ### 5.9 Að stjórna servo motor með MPU6050 (2%) ✓
+-youtube hér-
 
