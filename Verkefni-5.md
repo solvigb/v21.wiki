@@ -8,12 +8,13 @@
 
 1. Allir samskiptastaðilar sem deila sömu klukku signal eru samstillt
 
-2.Masterinn sendir gögn með einu bit í einu í gegnum mosi línuna, slaveinn getur líka sent til baka í gegnum miso línuna
-SCLK er línan fyrir klukkuna og SS/CS er lína fyrir meistarann til þess að velja á hvaða slave gögnin fara til
+ 2.Masterinn sendir gögn með einu bit í einu í gegnum mosi línuna, slaveinn getur líka sent til baka í gegnum miso línuna
+ SCLK er línan fyrir klukkuna og SS/CS er lína fyrir meistarann til þess að velja á hvaða slave gögnin fara til
 
 
-3.SPI er næstum með helmingið hraðari data transfer heldur en l2c og það eru engir start og stop bitar heldur þá geta gögn haldið áfram að streyma
-en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check og ekkert kerfi til þess að skoða hvort að gögn hafa komist að hinu tækinu 
+ 3.SPI er næstum með helmingið hraðari data transfer heldur en l2c og það eru engir start og stop bitar heldur þá geta gögn haldið áfram að 
+ streyma
+ en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check og ekkert kerfi til þess að skoða hvort að gögn hafa komist að hinu tækinu 
 ### 5.4 Þráðlaus samskipti tveggja Arduino með notkun nRF24L01 (í eina átt) (3%) 
 -youtube hér-
 ### 5.6 Inter-Integrated Circuit (I2C) Protocol (1%)
