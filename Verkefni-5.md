@@ -17,7 +17,7 @@
  en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check og ekkert kerfi til þess að skoða hvort að gögn hafa komist að hinu tækinu 
 ### 5.4 Þráðlaus samskipti tveggja Arduino með notkun nRF24L01 (í eina átt) (3%) 
 Það vantar blað með nafni og myndbandið er bara í 2 sekúndur, hafði ekki tekið fullt myndband
-https://youtu.be/mRU1cKKiBiQ
+https://youtu.be/mRU1cKKiBiQ 
 https://lastminuteengineers.com/nrf24l01-arduino-wireless-communication/
 ### 5.6 Inter-Integrated Circuit (I2C) Protocol (1%)
 1. Masterinn sendir addressuna sem að hann vill tala við á alla
@@ -33,7 +33,7 @@ https://lastminuteengineers.com/nrf24l01-arduino-wireless-communication/
 ### 5.8 MPU6050 (3%)
 1. MPU6050 er með 6-ása motiontracking kubb sem er 3-ása gyroscope og 3-ása hröðunarmælir og "Digital Motion Processor" eða DMP í litlum 4mm x 4mm pakka, það getur mælt hornréttar hreyfingar eða snúninga við alla þrá ása, stöðuga hreyfingin vegna þingdarafls, og líka dínamíka hreyfingin frá hreyfingu stuði eða titringi
 ### 5.9 Að stjórna servo motor með MPU6050 (2%) 
-https://youtu.be/y24gD7uSk8E
+https://youtu.be/y24gD7uSk8E 
 https://maker.pro/arduino/tutorial/how-to-control-a-servo-with-an-arduino-and-mpu6050
 
 
