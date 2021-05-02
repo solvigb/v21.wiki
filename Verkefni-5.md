@@ -1,4 +1,4 @@
-### 5.1 Interrupts (2%) ✓
+### 5.1 Interrupts (2%) 
 1. Forrit byrjar en ef að t.d þriðja fallið kallar á interupt þá fer interupt í gang og þegar að það er búið heldur forritið áfram til fjórða fallið
 
 2. Skyldi maður vilja fá tilkynningu frá tölvupósti þá væri það hægt að nota interupt til þess að spila versta hljóðið í heiminum í símann sinn
@@ -14,7 +14,7 @@ SCLK er línan fyrir klukkuna og SS/CS er lína fyrir meistarann til þess að v
 
 3.SPI er næstum með helmingið hraðari data transfer heldur en l2c og það eru engir start og stop bitar heldur þá geta gögn haldið áfram að streyma
 en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check og ekkert kerfi til þess að skoða hvort að gögn hafa komist að hinu tækinu 
-### 5.4 Þráðlaus samskipti tveggja Arduino með notkun nRF24L01 (í eina átt) (3%) ✓
+### 5.4 Þráðlaus samskipti tveggja Arduino með notkun nRF24L01 (í eina átt) (3%) 
 -youtube hér-
 ### 5.6 Inter-Integrated Circuit (I2C) Protocol (1%)
 
@@ -22,6 +22,6 @@ en ókostanir eru þessir, SPi lefyr bara 1 master, það er ekkert error check 
 
 ### 5.8 MPU6050 (3%) 
 
-### 5.9 Að stjórna servo motor með MPU6050 (2%) ✓
+### 5.9 Að stjórna servo motor með MPU6050 (2%) 
 -youtube hér-
 
