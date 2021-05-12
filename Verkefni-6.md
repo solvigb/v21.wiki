@@ -5,7 +5,7 @@
 
 ### Skriðdreka breygjur
 
-` // Vinstri
+ // Vinstri
   digitalWrite(in1, HIGH);
   digitalWrite(in2, LOW);
   digitalWrite(in3, HIGH);
@@ -18,4 +18,4 @@
   digitalWrite(in3, LOW);
   digitalWrite(in4, HIGH);
   delay(2000);
-  `
+  
