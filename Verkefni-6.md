@@ -1,4 +1,4 @@
-### # Verkefni 6 Sjálfkeyrandi bíll
+# Verkefni 6 Sjálfkeyrandi bíll
 ***
  í þessu verkefni gerði ég sjálfkeyrandi bíl með stefnuljósum, skriðdrekahreyfingu og hljóði.
 ## Myndbönd
