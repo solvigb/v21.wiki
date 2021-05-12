@@ -1,6 +1,11 @@
+# Verkefni 6
+í þessu verkefni gerði ég sjálfkeyrandi bíl með stefniljósum og hljóði
 
+## Myndir
 
+## Myndbönd
 
+## Kóði
 
 
 ### Skriðdreka breygjur
