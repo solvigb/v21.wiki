@@ -11,8 +11,8 @@
 3. Bíllin er núna með buzzer tengdan og það fer 1khz í hann þegar að það kemur hindrun og bíllin þarf að stoppa
 >    [-- youtube link](https://youtu.be/qCgc4mFzSK0)
 ## Kóði
-[1.1 - Ultrasonic + Servo test](https://github.com/solvigb/v21/blob/main/BillPrufa1.ino)
-[1.2 - Stutt skriðdreka prufa](https://github.com/solvigb/v21/blob/main/BillSkri_dreki1.ino)
+> [1.1 - Ultrasonic + Servo test](https://github.com/solvigb/v21/blob/main/BillPrufa1.ino)
+> [1.2 - Stutt skriðdreka prufa](https://github.com/solvigb/v21/blob/main/BillSkri_dreki1.ino)
 ## [ Verkefni 6 - Myndir](https://github.com/solvigb/v21/wiki/Verkefni-6-Myndir)
 
 
