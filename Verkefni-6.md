@@ -12,7 +12,7 @@
 
 ## Kóði
 
-[## Verkefni 6 - Myndir](https://github.com/solvigb/v21/wiki/Verkefni-6-Myndir)
+## [ Verkefni 6 - Myndir](https://github.com/solvigb/v21/wiki/Verkefni-6-Myndir)
 
 
 
