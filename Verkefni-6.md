@@ -12,6 +12,7 @@
 >    [-- youtube link](https://youtu.be/qCgc4mFzSK0)
 ## Kóði
 [1.1 - Ultrasonic + Servo test](https://github.com/solvigb/v21/blob/main/BillPrufa1.ino)
+[https://github.com/solvigb/v21/blob/main/BillSkri_dreki1.ino](1.2 - Stutt skriðdreka prufa)
 ## [ Verkefni 6 - Myndir](https://github.com/solvigb/v21/wiki/Verkefni-6-Myndir)
 
 
