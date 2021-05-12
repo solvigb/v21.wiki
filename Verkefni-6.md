@@ -3,8 +3,6 @@
 
 í þessu verkefni gerði ég sjálfkeyrandi bíl með stefniljósum og hljóði
 
-## Myndir
-
 ## Myndbönd
 1. Bíllin nær að lita í kringum sig með mini servo mótor og ákveða hvor leið er betri með ultrasonic sensor
 
@@ -13,6 +11,9 @@
 3. Bíllin er núna með buzzer tengdan og það fer 1khz í hann þegar að það kemur hindrun og bíllin þarf að stoppa
 
 ## Kóði
+
+## Myndir
+![](https://github.com/solvigb/v21/blob/main/20210512_101336.jpg)
 
 
 ### Skriðdreka breygjur
