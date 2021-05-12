@@ -12,8 +12,8 @@
 
 ## Kóði
 
-## Myndir
-![](https://github.com/solvigb/v21/blob/main/20210512_101336.jpg)
+[## Verkefni 6 - Myndir](https://github.com/solvigb/v21/wiki/Verkefni-6-Myndir)
+
 
 
 ### Skriðdreka breygjur
