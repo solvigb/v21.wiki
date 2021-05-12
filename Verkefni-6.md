@@ -4,8 +4,8 @@
 í þessu verkefni gerði ég sjálfkeyrandi bíl með stefniljósum og hljóði
 
 ## Myndbönd
-1. Bíllin nær að lita í kringum sig með mini servo mótor og ákveða hvor leið er betri með ultrasonic sensor
-   [-- youtube link](https://youtu.be/ZGVI8uqPJlw)
+ 1. Bíllin nær að lita í kringum sig með mini servo mótor og ákveða hvor leið er betri með ultrasonic sensor
+>    [-- youtube link](https://youtu.be/ZGVI8uqPJlw)
 2. Bíllin er með stefniljós og það kviknar á þeim með hægri eða vinstri beygju
 
 3. Bíllin er núna með buzzer tengdan og það fer 1khz í hann þegar að það kemur hindrun og bíllin þarf að stoppa
