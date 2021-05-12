@@ -1,8 +1,6 @@
 # Verkefni 6 Sjálfkeyrandi bíll
 ***
-
-í þessu verkefni gerði ég sjálfkeyrandi bíl með stefniljósum og hljóði
-
+# í þessu verkefni gerði ég sjálfkeyrandi bíl með stefnuljósum, skriðdrekahreyfingu og hljóði.
 ## Myndbönd
  1. Bíllin nær að lita í kringum sig með mini servo mótor og ákveða hvor leið er betri með ultrasonic sensor
 >    [-- youtube link](https://youtu.be/ZGVI8uqPJlw)
