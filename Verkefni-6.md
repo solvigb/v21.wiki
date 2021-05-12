@@ -1,4 +1,6 @@
-# Verkefni 6
+# Verkefni 6 Sjálfkeyrandi bíll
+***
+
 í þessu verkefni gerði ég sjálfkeyrandi bíl með stefniljósum og hljóði
 
 ## Myndir
